@@ -41,7 +41,7 @@ Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfara
 <strong>Community &amp; Social:</strong><br/>
 <table>
   <tr>    
-    <td align="center"><a href="https://instagram.com/moj.sadafi" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="30" height="30"/></a></td>
+    <td align="center"><a href="https://instagram.com/the_mojjss" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="30" height="30"/></a></td>
     <td align="center"><a href="https://open.spotify.com/user/uvv0t1rokcl6e13eeathj1fx4?si=14f956f643ee4e20" target="_blank"><img src="https://raw.githubusercontent.com/mojjss/mojjss/refs/heads/main/Files/pngegg.png" alt="Spotify" width="30" height="30"/></a>
     </td>
     <td align="center"><a href="https://www.youtube.com/channel/UCAo6-TSu7BjE7hbuzoFZW0w" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" width="37" height="37"/></a></td>
