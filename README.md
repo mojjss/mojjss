@@ -1,10 +1,10 @@
 ![MasterHead](https://github.com/mojjss/mojjss/assets/62790976/7e053f84-caf3-4e75-921b-b40e5d1c49bf)
 
 <h1>Hi, I'm Mojtaba Sadafi</h1>
-<h3>Computer Engineering Graduate | AI & Power Systems Researcher</h3>
+<h3>Computer Engineering Graduate | AI & Power Systems Researcher | Machine Learning, GNNs & Optimization </h3>
 
 <p>
-Based in Rasht, I am a B.Sc. student in Computer Engineering at <strong>Esfarayen University of Technology</strong>. 
+Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfarayen University of Technology</strong>. 
   I’m actively deepening my skills in machine learning, neural networks, and algorithm design, and I apply them to real‑world engineering problems with a particular focus on power systems. 
   Currently, I’m working on research projects that use these methods for <strong>strategic PMU placement</strong> in distribution networks, 
   algorithm‑driven optimization of <strong>high‑voltage AC–DC converter performance</strong>, and intelligent sensor configuration. 
