@@ -40,82 +40,93 @@
 
 
   
-</ul>
-<h3 align="left">🔬 Research Projects</h3>
-
-
+<h3>🔬 Research Projects</h3>
 
 <h4>Current Research</h4>
 
 <ul>
   <li>
-    <strong>GNN-Based PMU Placement</strong><br/>
-    <em>Graph Learning · Power-System Observability</em><br/>
-    Learning PMU locations from greedy reference solutions under changing
-    network topologies, with coverage-aware decoding and evaluation on
-    IEEE power-system test networks.<br/>
-    <a href="https://github.com/mojjss/pmu-placement-gnn-second-phase-public">Code &amp; results</a>
+    <p>
+      <strong>Power-System Anomaly Detection &amp; Disturbance Diagnosis</strong><br/>
+      Investigating machine-learning methods for detecting anomalies and diagnosing
+      power-system disturbances using PMU measurements.
+      <em>Journal manuscript in preparation.</em>
+    </p>
+  </li>
+  <li>
+    <p>
+      <strong>GNN-Based PMU Placement</strong><br/>
+      Learning PMU locations under changing network topologies using greedy
+      supervision and coverage-aware decoding, with evaluation on IEEE
+      power-system test networks.
+      <a href="https://github.com/mojjss/pmu-placement-gnn-second-phase-public">[Code]</a>
+    </p>
   </li>
 </ul>
 
-
-
-<details open>
-  <summary><strong>📚 Previous Research &amp; Released Software</strong></summary>
-  <br/>
 <h4>Previous Research &amp; Released Software</h4>
 
 <ul>
   <li>
-    <strong>PMU Placement with Genetic Algorithms and Dynamic Programming</strong><br/>
-    <em>Computational Optimization · Power Systems</em><br/>
-    A comparative study of genetic algorithms and dynamic programming
-    for selecting PMU locations.<br/>
-    <a href="https://doi.org/10.1109/EPDC67173.2025.11278270">IEEE conference paper</a>
+    <p>
+      <strong>First-Phase PMU Placement Framework</strong><br/>
+      An earlier research-software release providing greedy baselines, intact and
+      faulted network datasets, and a reusable Python package for graph-learning
+      experiments.
+      <a href="https://github.com/mojjss/pmu-placement-gnn-first-phase-public">[Code]</a>
+    </p>
   </li>
   <li>
-    <strong>First-Phase PMU Placement Framework</strong><br/>
-    <em>Graph Learning · Research Software</em><br/>
-    An earlier software release providing a deterministic greedy baseline,
-    intact and faulted network datasets, and a reusable Python package
-    for graph-learning experiments.<br/>
-    <a href="https://github.com/mojjss/pmu-placement-gnn-first-phase-public">Code &amp; documentation</a>
+    <p>
+      <strong>PMU Placement with Genetic Algorithms and Dynamic Programming</strong><br/>
+      A comparative study of optimization methods for selecting PMU locations.
+      <em>IEEE conference paper, 2025.</em>
+      <a href="https://doi.org/10.1109/EPDC67173.2025.11278270">[Paper]</a>
+    </p>
+  </li>
+  <li>
+    <p>
+      <strong>Sensor Reduction in Multilevel Converters</strong><br/>
+      Collaborative research on reducing measurement components in NNPC and
+      AAMC converters, contributing to modeling, algorithm prototyping, and simulations.
+      <a href="https://doi.org/10.1109/PEDSTC65486.2025.10911941">[NNPC Paper]</a>
+      <a href="https://doi.org/10.1109/PEDSTC65486.2025.10911990">[AAMC Paper]</a>
+    </p>
   </li>
 </ul>
-</details>
-
 
 <details>
   <summary><strong>💻 Practical &amp; Personal Projects</strong></summary>
   <br/>
-<ul>
-  <li>
-    <strong>RS-44 Satellite Doppler Analysis</strong><br/>
-    <em>Scientific Computing · Signal Processing</em><br/>
-    An educational MATLAB simulation combining orbital propagation,
-    Doppler modeling, Fourier analysis, and radial-velocity estimation.<br/>
-    <a href="https://github.com/mojjss/rs44-satellite-doppler-analysis">Code, figures &amp; technical report</a>
-  </li>
-  <li>
-    <strong>Focus Studio</strong><br/>
-    <em>Python · Desktop Software · Productivity</em><br/>
-    A focus timer and study planner I built for my own workflow,
-    with session history, analytics, local storage, and an optional
-    browser dashboard.<br/>
-    <a href="https://github.com/mojjss/mojjss_focus_studio">Code &amp; usage guide</a>
-  </li>
-  <li>
-    <strong>Electrical Engineering Experiments</strong><br/>
-    <em>Signal Processing · Python · MATLAB · C</em><br/>
-    A collection of smaller projects and hands-on experiments
-    exploring electrical engineering and signal processing.<br/>
-    <a href="https://github.com/mojjss/Electrical-Small-Projects">Project collection</a>
-  </li>
-</ul>
-  
+
+  <ul>
+    <li>
+      <p>
+        <strong>RS-44 Satellite Doppler Analysis</strong><br/>
+        An educational MATLAB simulation combining orbital propagation, Doppler
+        modeling, Fourier analysis, and radial-velocity estimation.
+        <a href="https://github.com/mojjss/rs44-satellite-doppler-analysis">[Code]</a>
+        <a href="https://github.com/mojjss/rs44-satellite-doppler-analysis/blob/main/DETAILED_TECHNICAL_REPORT.md">[Report]</a>
+      </p>
+    </li>
+    <li>
+      <p>
+        <strong>Focus Studio</strong><br/>
+        A Python focus timer and study planner built for my own workflow, with
+        session history, analytics, local storage, and an optional browser dashboard.
+        <a href="https://github.com/mojjss/mojjss_focus_studio">[Code]</a>
+      </p>
+    </li>
+    <li>
+      <p>
+        <strong>Electrical Engineering Experiments</strong><br/>
+        Smaller projects exploring signal processing and electrical engineering,
+        implemented mainly in Python, MATLAB, and C.
+        <a href="https://github.com/mojjss/Electrical-Small-Projects">[Code]</a>
+      </p>
+    </li>
+  </ul>
 </details>
-
-
 
 
 
