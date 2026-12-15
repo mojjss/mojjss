@@ -1,15 +1,26 @@
-![MasterHead](https://github.com/mojjss/mojjss/assets/62790976/7e053f84-caf3-4e75-921b-b40e5d1c49bf)
+![MasterHead](https://github.com/mojjss/mojjss/assets/62790976/7e053f84-caf3-4e75-921b-b40e5d1c49bf) 
 
 <h1>Hi, I'm Mojtaba Sadafi</h1>
 <h3>Computer Engineering Graduate | AI & Power Systems Researcher | Machine Learning, GNNs & Optimization </h3>
 
 <p>
-Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfarayen University of Technology</strong>. 
-  I’m actively deepening my skills in machine learning, neural networks, and algorithm design, and I apply them to real‑world engineering problems with a particular focus on power systems. 
-  Currently, I’m working on research projects that use these methods for <strong>strategic PMU placement</strong> in distribution networks, 
-  algorithm‑driven optimization of <strong>high‑voltage AC–DC converter performance</strong>, and intelligent sensor configuration. 
-  Eager to keep learning, building, and turning theoretical ideas into practical, intelligent solutions for modern energy infrastructure.
+  Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from
+  <strong>Esfarayen University of Technology</strong>.
+  My research combines machine learning, graph neural networks, and computational
+  optimization to address engineering problems, particularly in power systems.
 </p>
+
+<p>
+  I’m currently working on <strong>phasor measurement unit (PMU) placement</strong>
+  and power-system observability, algorithm-driven optimization of
+  <strong>high-voltage AC–DC converter performance</strong>, and intelligent
+  sensor configuration. Alongside my research, I continue to develop my skills
+  in neural networks and algorithm design and build practical software and
+  scientific-computing projects. I enjoy turning theoretical ideas into
+  practical solutions for modern energy infrastructure and exploring
+  applications beyond my main research.
+</p>
+
 
 
 <ul>
@@ -85,8 +96,9 @@ Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfara
     <a href="https://github.com/mojjss/Electrical-Small-Projects">Project collection</a>
   </li>
 </ul>
+<!---
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/62790976/211205524-5f538fe4-678b-4fe7-8d7e-94e4f0a2cba4.gif">
-
+--->
 <h3 align="left">🔗 Connect</h3>
 
 <strong>Professional Networks:</strong><br/>
@@ -100,15 +112,33 @@ Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfara
   </tr>
 </table>
 
-<strong>Community &amp; Social:</strong><br/>
-<table>
-  <tr>    
-    <td align="center"><a href="https://instagram.com/the_mojjss" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="30" height="30"/></a></td>
-    <td align="center"><a href="https://open.spotify.com/user/uvv0t1rokcl6e13eeathj1fx4?si=14f956f643ee4e20" target="_blank"><img src="https://raw.githubusercontent.com/mojjss/mojjss/refs/heads/main/Files/pngegg.png" alt="Spotify" width="30" height="30"/></a>
-    </td>
-    <td align="center"><a href="https://www.youtube.com/channel/UCAo6-TSu7BjE7hbuzoFZW0w" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" width="37" height="37"/></a></td>
-  </tr>
-</table>
+<details>
+  <summary><strong>🎧 Beyond Research - Community &amp; Social</strong></summary>
+  <br/>
+
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://instagram.com/the_mojjss" target="_blank">
+          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
+               alt="Instagram" width="30" height="30"/>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://open.spotify.com/user/uvv0t1rokcl6e13eeathj1fx4" target="_blank">
+          <img src="https://raw.githubusercontent.com/mojjss/mojjss/refs/heads/main/Files/pngegg.png"
+               alt="Spotify" width="30" height="30"/>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://www.youtube.com/channel/UCAo6-TSu7BjE7hbuzoFZW0w" target="_blank">
+          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
+               alt="YouTube" width="37" height="37"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</details>
 
 <h3 align="left">🛠️ Tech Stack</h3>
 <table>
@@ -126,6 +156,9 @@ Based in Rasht, I am a Computer Engineering graduate (B.Sc.) from <strong>Esfara
   <img src="https://komarev.com/ghpvc/?username=mojjss&style=for-the-badge&color=blue&label=Profile%20views" alt="mojjss" />
 </p>
 
+<p align="right">
+  <sub>Banner photograph: Cygnus region of the Milky Way. Captured in Deylaman, Gilan, Iran, by Mojtaba Sadafi.</sub>
+</p>
 <!---
 mojjss/mojjss is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
