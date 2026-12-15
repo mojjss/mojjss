@@ -40,7 +40,7 @@
 
 
   
-<h3>🔬 Research Projects</h3>
+<h2>🔬 Research Projects</h2>
 
 <h4>Current Research</h4>
 
@@ -100,7 +100,18 @@
   <br/>
 
   <ul>
-    <li>
+<li>
+  <p>
+    <strong>MinerU PDF-to-Markdown Converter</strong><br/>
+    A Python desktop interface for converting research papers into Markdown
+    and structured output using MinerU, with batch processing, cloud and
+    local conversion, and resumable workflows.
+    <a href="https://github.com/mojjss/mineru-pdf-to-markdown">[Code]</a>
+  </p>
+</li>
+
+    
+  <li>
       <p>
         <strong>RS-44 Satellite Doppler Analysis</strong><br/>
         An educational MATLAB simulation combining orbital propagation, Doppler
@@ -125,6 +136,10 @@
         <a href="https://github.com/mojjss/Electrical-Small-Projects">[Code]</a>
       </p>
     </li>
+
+
+
+    
   </ul>
 </details>
 
@@ -136,7 +151,7 @@
 <!---
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/62790976/211205524-5f538fe4-678b-4fe7-8d7e-94e4f0a2cba4.gif">
 --->
-<h3 align="left">🔗 Connect</h3>
+<h2 align="left">🔗 Connect</h2>
 
 <strong>Professional Networks:</strong><br/>
 <table>
@@ -177,7 +192,7 @@
   </table>
 </details>
 
-<h3 align="left">🛠️ Tech Stack</h3>
+<h2 align="left">🛠️ Tech Stack</h2>
 <table>
   <tr>
     <td align="center"><a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a></td>
