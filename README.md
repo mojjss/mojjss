@@ -34,8 +34,16 @@
 <li>🌐 <strong>Personal Website:</strong>
   <a href="https://mojsadafi.ir" target="_blank">mojsadafi.ir</a>
 </li>
+
+
+
+
+
+  
 </ul>
 <h3 align="left">🔬 Research Projects</h3>
+
+
 
 <h4>Current Research</h4>
 
@@ -50,6 +58,11 @@
   </li>
 </ul>
 
+
+
+<details open>
+  <summary><strong>📚 Previous Research &amp; Released Software</strong></summary>
+  <br/>
 <h4>Previous Research &amp; Released Software</h4>
 
 <ul>
@@ -69,9 +82,12 @@
     <a href="https://github.com/mojjss/pmu-placement-gnn-first-phase-public">Code &amp; documentation</a>
   </li>
 </ul>
+</details>
 
-<h3 align="left">💻 Practical &amp; Personal Projects</h3>
 
+<details>
+  <summary><strong>💻 Practical &amp; Personal Projects</strong></summary>
+  <br/>
 <ul>
   <li>
     <strong>RS-44 Satellite Doppler Analysis</strong><br/>
@@ -96,6 +112,16 @@
     <a href="https://github.com/mojjss/Electrical-Small-Projects">Project collection</a>
   </li>
 </ul>
+  
+</details>
+
+
+
+
+
+
+
+
 <!---
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/62790976/211205524-5f538fe4-678b-4fe7-8d7e-94e4f0a2cba4.gif">
 --->
